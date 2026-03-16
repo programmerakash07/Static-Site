@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /assets/audio/
+Disallow: /assets/fonts/
+Allow: /assets/images/
+Allow: /assets/icons/
+Allow: /css/
+Allow: /js/
+
+# Crawl-delay
+Crawl-delay: 10
+
+# Sitemap
+Sitemap: https://www.akashmishra.site/sitemap.xml 

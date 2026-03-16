@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Subscribe to Newsletter - Akash Mishra</title>
+    <meta name="description" content="Subscribe to Akash Mishra's newsletter to follow my web development journey. Get updates on my portfolio projects, coding experiments, and personal tech explorations.">
+    <meta name="keywords" content="Akash Mishra Newsletter, Web Developer Deoria, Portfolio Updates, Coding Journey, Tech Newsletter, Web Development Portfolio, Akash Mishra Updates">
+    <meta name="author" content="Akash Mishra">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="crawled-date" content="2025-06-19">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.akashmishra.site/subscribe.html">
+    
+    <!-- Language and Region -->
+    <meta name="language" content="English">
+    <meta name="geo.region" content="IN-UP">
+    <meta name="geo.placename" content="Deoria">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Akash Mishra - Developer Portfolio">
+    <meta property="og:title" content="Subscribe to Akash's Web Development Portfolio Newsletter">
+    <meta property="og:description" content="Stay updated with my latest portfolio projects and coding journey. Subscribe to receive updates about my personal web development experiments and tech explorations.">
+    <meta property="og:image" content="https://www.akashmishra.site/assets/images/logo/logo.jpg">
+    <meta property="og:url" content="https://www.akashmishra.site/subscribe.html">
+    <meta property="og:locale" content="en_IN">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Subscribe to Akash's Web Development Portfolio Updates">
+    <meta name="twitter:description" content="Stay connected with my web development journey and portfolio projects. Subscribe for updates on my coding experiments and tech adventures.">
+    <meta name="twitter:image" content="https://www.akashmishra.site/assets/images/logo/logo.jpg">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Subscribe to Akash Mishra's Updates",
+      "description": "Subscribe to receive updates about Akash Mishra's web development portfolio and projects.",
+      "publisher": {
+        "@type": "Person",
+        "name": "Akash Mishra",
+        "url": "https://www.akashmishra.site",
+        "image": "https://www.akashmishra.site/assets/images/logo/logo.jpg",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.akashmishra.site/assets/images/logo/logo.jpg",
+          "width": "512",
+          "height": "512"
+        }
+      }
+    }
+    </script>
+    
+    <!-- Additional SEO Tags -->
+    <meta name="theme-color" content="#4A6CF7">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="assets/images/logo/logo.jpg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Animation Libraries -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        /* Subscribe page specific styles */
+        .page-header {
+            padding: 9rem 0 4rem;
+            background-color: var(--color-dark-lighter);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 150%, rgba(74, 108, 247, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% -50%, rgba(99, 125, 255, 0.15) 0%, transparent 50%),
+                linear-gradient(135deg, rgba(30, 45, 128, 0.1) 0%, rgba(74, 108, 247, 0.05) 100%);
+            z-index: 1;
+            animation: gradientShift 15s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .page-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(45deg, var(--color-dark) 25%, transparent 25%) -50px 0,
+                linear-gradient(-45deg, var(--color-dark) 25%, transparent 25%) -50px 0,
+                linear-gradient(45deg, transparent 75%, var(--color-dark) 75%) -50px 0,
+                linear-gradient(-45deg, transparent 75%, var(--color-dark) 75%) -50px 0;
+            background-size: 100px 100px;
+            opacity: 0.03;
+            z-index: 1;
+            animation: patternMove 20s linear infinite;
+        }
+
+        @keyframes patternMove {
+            0% { background-position: -50px 0, -50px 0, -50px 0, -50px 0; }
+            100% { background-position: 50px 100px, 50px 100px, 50px 100px, 50px 100px; }
+        }
+
+        .page-header .container {
+            position: relative;
+            z-index: 3;
+        }
+
+        .page-header .subscribe-text {
+            font-size: 6rem;
+            font-weight: 800;
+            color: rgba(74, 108, 247, 0.1);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            pointer-events: none;
+            z-index: 1;
+            width: 100%;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: var(--color-light);
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .page-header p {
+            color: var(--color-light-muted);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 2;
+            background-color: transparent;
+        }
+
+        .about-section {
+            padding: 6rem 0;
+            background-color: var(--color-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 0% 0%, rgba(74, 108, 247, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(74, 108, 247, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .about-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(45deg, var(--color-dark-lighter) 25%, transparent 25%),
+                linear-gradient(-45deg, var(--color-dark-lighter) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, var(--color-dark-lighter) 75%),
+                linear-gradient(-45deg, transparent 75%, var(--color-dark-lighter) 75%);
+            background-size: 200px 200px;
+            opacity: 0.02;
+            z-index: 0;
+            animation: patternShift 30s linear infinite;
+        }
+
+        @keyframes patternShift {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-200px) rotate(5deg); }
+        }
+
+        .subscribe-form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem;
+            background: var(--color-dark-lightest);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .form-title {
+            color: var(--color-light);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .form-description {
+            color: var(--color-light-muted);
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .simple-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--color-light);
+            font-weight: 500;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--color-dark-lighter);
+            border-radius: 8px;
+            background: var(--color-dark);
+            color: var(--color-light);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input::placeholder {
+            color: var(--color-light-muted);
+            opacity: 0.7;
+        }
+
+        .form-group input:focus {
+            border-color: var(--color-primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.1);
+        }
+
+        .subscribe-btn {
+            width: 100%;
+            padding: 1rem;
+            margin-top: 1rem;
+            background: #3451B2;  /* Darker shade of primary blue */
+            border: none;
+            border-radius: 8px;
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            box-shadow: 0 2px 4px rgba(74, 108, 247, 0.2);
+        }
+
+        .subscribe-btn:hover {
+            background: #4A6CF7;  /* Lighter shade of blue */
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(74, 108, 247, 0.3);
+        }
+
+        .subscribe-btn:active {
+            transform: translateY(0);
+            background: #3451B2;  /* Back to darker shade when clicked */
+            box-shadow: 0 2px 4px rgba(74, 108, 247, 0.2);
+        }
+
+        .benefits-list {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(74, 108, 247, 0.1);
+        }
+
+        .benefits-list h3 {
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .benefits-list ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin: 0;
+        }
+
+        .benefits-list li {
+            color: var(--color-light-muted);
+            padding: 1rem;
+            font-size: 1rem;
+            background: var(--color-dark);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(74, 108, 247, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .benefits-list li::before {
+            content: '✓';
+            color: var(--color-primary);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .benefits-list li:hover {
+            transform: translateY(-2px);
+            border-color: var(--color-primary);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .page-header {
+                padding: 7rem 0 3rem;
+            }
+
+            .page-header .subscribe-text {
+                font-size: 4rem;
+                letter-spacing: 4px;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .subscribe-form {
+                padding: 2rem;
+                margin: 1rem;
+            }
+
+            .form-title {
+                font-size: 1.8rem;
+            }
+
+            .benefits-list ul {
+                grid-template-columns: 1fr;
+            }
+
+            .benefits-list li {
+                padding: 0.8rem;
+            }
+        }
+
+        /* Add styles for confirmation message */
+        .confirmation-message {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .confirmation-message h3 {
+            color: var(--color-primary);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .confirmation-message p {
+            color: var(--color-light-muted);
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .confirmation-message .checkmark {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 2rem;
+            background-color: var(--color-primary);
+            position: relative;
+            animation: scaleIn 0.5s ease-in-out;
+        }
+
+        .confirmation-message .checkmark::after {
+            content: '';
+            width: 30px;
+            height: 60px;
+            border: solid white;
+            border-width: 0 6px 6px 0;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -60%) rotate(45deg);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes scaleIn {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">AM</a>
+            </div>
+            <div class="menu-btn">
+                <div class="menu-btn__burger"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="pc-setup.html">PC Specs</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="subscribe.html" class="active">Subscribe</a></li>
+                <li><a href="feedback.html" class="contact-btn">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="subscribe-text">Subscribe</div>
+        <div class="container">
+            <h1 data-aos="fade-up">Subscribe to My Newsletter</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Join my exclusive community and never miss out on new web development insights</p>
+        </div>
+        <div id="particles-js"></div>
+    </header>
+
+    <main class="about-section">
+        <div class="container">
+            <div class="subscribe-form" data-aos="fade-up">
+                <h2 class="form-title">Get Weekly Updates</h2>
+                <p class="form-description">Subscribe to receive hand-picked web development tips, design inspiration, and exclusive content directly in your inbox.</p>
+
+                <form id="newsletter-form" class="simple-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                    </div>
+
+                    <button type="submit" class="subscribe-btn">Subscribe Now</button>
+                </form>
+
+                <!-- Add confirmation message HTML -->
+                <div class="confirmation-message" id="confirmation-message">
+                    <div class="checkmark"></div>
+                    <h3>Successfully Subscribed!</h3>
+                    <p>Welcome to the community! You'll receive your first newsletter soon with the latest web development insights and updates.</p>
+                </div>
+
+                <div class="benefits-list" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Subscriber Benefits</h3>
+                    <ul>
+                        <li>Weekly web development newsletters</li>
+                        <li>Exclusive tutorials and guides</li>
+                        <li>Early access to new content</li>
+                        <li>Monthly development tips</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(74, 108, 247, 0.1)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(74, 108, 247, 0.07)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(74, 108, 247, 0.05)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="rgba(74, 108, 247, 0.03)" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Branding & Social -->
+                <div class="footer-branding">
+                    <h3 class="footer-logo">Akash Mishra</h3>
+                    <p class="footer-tagline">Commerce Student. Hobby Developer. Gamer.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/919336323925" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                        <a href="mailto:akashmishra.site@gmail.com" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/akash__mishra.07/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Footer Links -->
+                    <div class="footer-links-container">
+                        <!-- Navigation Links -->
+                        <div class="footer-links-section">
+                            <h4 class="footer-heading">Navigation</h4>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="skills.html">Skills</a></li>
+                                <li><a href="projects.html">Projects</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- More Links -->
+                        <div class="footer-links-section">
+                            <h4 class="footer-heading">More</h4>
+                            <ul class="footer-links">
+                                <li><a href="pc-setup.html">PC Specs</a></li>
+                                <li><a href="resume.html">Resume</a></li>
+                                <li><a href="feedback.html">Feedback</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Contact Links -->
+                        <div class="footer-links-section">
+                            <h4 class="footer-heading">Contact</h4>
+                            <ul class="footer-links">
+                                <li><a href="contact.html">Get In Touch</a></li>
+                                <li><a href="https://wa.me/919336323925" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                                <li><a href="mailto:akashmishra.site@gmail.com" target="_blank" rel="noopener noreferrer">Email</a></li>
+                                <li><a href="https://www.instagram.com/akash__mishra.07/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Copyright Section -->
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2025 Akash Mishra. All Rights Reserved.</p>
+                    <div class="footer-credits">
+                        <p>Designed & Built with <span class="heart">❤️</span> by <span class="highlight">Akash</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Matrix Text Effect -->
+    <canvas id="matrix-canvas" class="matrix-effect"></canvas>
+
+    <!-- Scripts -->
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Firebase SDK -->
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js";
+        import { getDatabase, ref, set, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-database.js";
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyBc1FBQlXkGlNKs_0C119c8pf1SfKp0alo",
+            authDomain: "subscription-data-489d9.firebaseapp.com",
+            databaseURL: "https://subscription-data-489d9-default-rtdb.firebaseio.com",
+            projectId: "subscription-data-489d9",
+            storageBucket: "subscription-data-489d9.firebasestorage.app",
+            messagingSenderId: "324024075696",
+            appId: "1:324024075696:web:db0b2e0bb972d959c6c275"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+
+        // Form submission handling
+        document.getElementById('newsletter-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Get form and confirmation elements
+            const form = this;
+            const confirmationMessage = document.getElementById('confirmation-message');
+            const benefitsList = document.querySelector('.benefits-list');
+            const submitButton = form.querySelector('.subscribe-btn');
+            
+            try {
+                // Disable submit button and show loading state
+                submitButton.disabled = true;
+                submitButton.textContent = 'Subscribing...';
+                
+                // Get form data
+                const name = form.querySelector('#name').value.trim();
+                const email = form.querySelector('#email').value.trim();
+                
+                // Create subscription data object
+                const subscriptionData = {
+                    email: email,
+                    timestamp: serverTimestamp(),
+                    subscriptionDate: new Date().toISOString()
+                };
+                
+                // Save to Firebase using name as the key
+                const subscriptionsRef = ref(database, 'subscriptions/' + name);
+                await set(subscriptionsRef, subscriptionData);
+                
+                // Hide the form and benefits list with fade out effect
+                form.style.opacity = '0';
+                if (benefitsList) benefitsList.style.opacity = '0';
+                
+                setTimeout(() => {
+                    // Hide form and benefits completely
+                    form.style.display = 'none';
+                    if (benefitsList) benefitsList.style.display = 'none';
+                    
+                    // Show confirmation message
+                    confirmationMessage.style.display = 'block';
+                    
+                    // Reset form for future use (if page is refreshed)
+                    form.reset();
+                }, 500);
+                
+            } catch (error) {
+                console.error('Error saving subscription:', error);
+                // Show error message to user
+                alert('Sorry, there was an error processing your subscription. Please try again later.');
+                
+                // Reset button state
+                submitButton.disabled = false;
+                submitButton.textContent = 'Subscribe Now';
+            }
+        });
+
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Initialize particles.js
+        particlesJS('particles-js', {
+            particles: {
+                number: {
+                    value: 80,
+                    density: {
+                        enable: true,
+                        value_area: 800
+                    }
+                },
+                color: {
+                    value: '#4A6CF7'
+                },
+                shape: {
+                    type: 'circle'
+                },
+                opacity: {
+                    value: 0.5,
+                    random: false,
+                    anim: {
+                        enable: false
+                    }
+                },
+                size: {
+                    value: 3,
+                    random: true,
+                    anim: {
+                        enable: false
+                    }
+                },
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: '#4A6CF7',
+                    opacity: 0.2,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: 'none',
+                    random: false,
+                    straight: false,
+                    out_mode: 'out',
+                    bounce: false
+                }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: {
+                    onhover: {
+                        enable: true,
+                        mode: 'grab'
+                    },
+                    onclick: {
+                        enable: true,
+                        mode: 'push'
+                    },
+                    resize: true
+                },
+                modes: {
+                    grab: {
+                        distance: 140,
+                        line_linked: {
+                            opacity: 0.5
+                        }
+                    },
+                    push: {
+                        particles_nb: 4
+                    }
+                }
+            },
+            retina_detect: true
+        });
+    </script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/cursor.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/matrix.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/main.js"></script>
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/688738aff072f7192b20daba/1j183asde';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+</html>

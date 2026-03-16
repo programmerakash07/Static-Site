@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://www.akashmishra.site/feedback.html">
+    <meta name="crawled-date" content="2025-06-19">
+    <meta name="description"
+        content="Share your thoughts about Akash Mishra's web developer portfolio from Deoria. Your feedback helps me improve my personal portfolio website and enhances the showcase of my coding projects.">
+    <meta name="keywords"
+        content="Akash Mishra Portfolio Feedback, Web Developer Portfolio Review, Akash Mishra Deoria, Portfolio Website Feedback, Developer Portfolio Rating, Web Development Portfolio">
+    <meta name="author" content="Akash Mishra">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="geo.region" content="IN-UP">
+    <meta name="geo.placename" content="Deoria">
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://www.gstatic.com https://assets10.lottiefiles.com https://*.firebaseio.com https://*.firebase.com https://*.googleapis.com https://embed.tawk.to; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://firestore.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebase.com https://*.googleapis.com https://feedback-rate-page-default-rtdb.firebaseio.com; frame-src 'self' https://www.google.com https://*.firebaseapp.com https://embed.tawk.to">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Feedback - Akash Mishra | Web Developer Portfolio">
+    <meta property="og:description"
+        content="Share your thoughts about my web development portfolio website. Help me improve how I showcase my personal projects and coding journey with your feedback.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.akashmishra.site/feedback.html">
+    <meta property="og:image" content="assets/images/logo/logo.jpg">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:site_name" content="Akash Mishra - Developer Portfolio">
+
+    <title>Feedback - Akash Mishra</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="assets/images/logo/logo.jpg">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Feedback - Akash Mishra | Web Developer Portfolio">
+    <meta name="twitter:description"
+        content="Share your thoughts about my web development portfolio website and help me improve how I showcase my personal projects.">
+    <meta name="twitter:image" content="https://www.akashmishra.site/assets/images/logo/logo.jpg">
+    <meta name="twitter:creator" content="@akashmishra">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Portfolio Feedback for Akash Mishra",
+      "description": "Share your feedback about Akash Mishra's web developer portfolio from Deoria.",
+      "publisher": {
+        "@type": "Person",
+        "name": "Akash Mishra",
+        "url": "https://www.akashmishra.site",
+        "image": "https://www.akashmishra.site/assets/images/logo/logo.jpg",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.akashmishra.site/assets/images/logo/logo.jpg",
+          "width": "512",
+          "height": "512"
+        }
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Preload -->
+    <link rel="preload" href="js/main.js" as="script">
+    <link rel="preload" href="https://unpkg.com/aos@next/dist/aos.js" as="script">
+
+    <style>
+        /* Feedback Hero */
+        .feedback-hero {
+            position: relative;
+            padding: 10rem 0 6rem;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0f1526 0%, #131b30 100%);
+        }
+
+        .feedback-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(74, 108, 247, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(99, 125, 255, 0.1) 0%, transparent 60%);
+            z-index: 1;
+        }
+
+        .feedback-hero .container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+
+        .feedback-hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #4a6cf7, #9785ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+        }
+
+        .gradient-text span {
+            background: linear-gradient(to right, #9785ff, #4a6cf7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: var(--color-light-dimmed);
+            line-height: 1.6;
+        }
+
+        .hero-shapes .shape {
+            position: absolute;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .shape-1 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(74, 108, 247, 0.08) 0%, transparent 70%);
+            top: -100px;
+            right: -100px;
+            animation: float 8s infinite alternate;
+        }
+
+        .shape-2 {
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(99, 125, 255, 0.05) 0%, transparent 70%);
+            bottom: -50px;
+            left: -50px;
+            animation: float 12s infinite alternate-reverse;
+        }
+
+        .shape-3 {
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(120, 140, 255, 0.07) 0%, transparent 70%);
+            top: 50%;
+            left: 10%;
+            animation: float 10s infinite alternate;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(20px, 20px) scale(1.1);
+            }
+        }
+
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        /* Feedback Section */
+        .feedback-section {
+            min-height: 70vh;
+            padding: 6rem 0;
+            background-color: var(--color-dark);
+        }
+
+        .feedback-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title {
+            position: relative;
+            margin-bottom: 2.5rem;
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-primary), rgba(74, 108, 247, 0.5));
+            border-radius: 2px;
+        }
+
+        /* Glassmorphic Form Card */
+        .feedback-form-container {
+            position: relative;
+        }
+
+        .feedback-form-container::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(74, 108, 247, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .feedback-form {
+            background: rgba(30, 35, 50, 0.6);
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(74, 108, 247, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .feedback-form:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .feedback-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-primary), rgba(151, 133, 255, 0.7));
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+            color: var(--color-light);
+            letter-spacing: 0.5px;
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            background: rgba(15, 20, 30, 0.4);
+            border: 1px solid rgba(74, 108, 247, 0.2);
+            border-radius: 12px;
+            color: var(--color-light);
+            font-family: var(--font-primary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-control:focus {
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.2);
+            outline: none;
+            background: rgba(20, 25, 40, 0.6);
+        }
+
+        .form-control::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        /* Star Rating */
+        .rating-section {
+            margin-bottom: 1.5rem;
+            padding: 1.2rem;
+            background: rgba(15, 20, 30, 0.3);
+            border-radius: 12px;
+            border: 1px solid rgba(74, 108, 247, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .rating-section:hover {
+            border-color: rgba(74, 108, 247, 0.25);
+            background: rgba(15, 20, 30, 0.45);
+        }
+
+        .rating-container {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .rating-label {
+            color: var(--color-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            font-family: var(--font-heading);
+            letter-spacing: 0.3px;
+        }
+
+        .stars {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-start;
+            gap: 6px;
+        }
+
+        .stars input {
+            display: none;
+        }
+
+        .stars label {
+            cursor: pointer;
+            font-size: 26px;
+            color: rgba(255, 255, 255, 0.15);
+            transition: color 0.2s ease, transform 0.2s ease, text-shadow 0.2s ease;
+        }
+
+        .stars label:hover {
+            transform: scale(1.2);
+        }
+
+        .stars label:hover,
+        .stars label:hover~label,
+        .stars input:checked~label {
+            color: #fbbf24;
+            text-shadow: 0 0 12px rgba(251, 191, 36, 0.4);
+        }
+
+        /* Submit Button */
+        .btn-primary {
+            background: linear-gradient(90deg, var(--color-primary), #7367f0);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 15px rgba(74, 108, 247, 0.2);
+            width: 100%;
+            margin-top: 1rem;
+            gap: 8px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px rgba(74, 108, 247, 0.3);
+            background: linear-gradient(90deg, #4361ee, #7367f0);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-primary .spinner-small {
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Info Card (right column) */
+        .feedback-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: rgba(30, 35, 50, 0.5);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(74, 108, 247, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            border-color: rgba(74, 108, 247, 0.2);
+        }
+
+        .info-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--color-light);
+        }
+
+        .info-card h3::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-primary), rgba(74, 108, 247, 0.5));
+            border-radius: 2px;
+            margin-top: 8px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            padding: 1rem;
+            background: rgba(15, 20, 30, 0.3);
+            border-radius: 12px;
+            border: 1px solid rgba(74, 108, 247, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .info-item:hover {
+            transform: translateX(5px);
+            border-color: rgba(74, 108, 247, 0.2);
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            padding: 8px;
+            border-radius: 10px;
+            background: rgba(74, 108, 247, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--color-primary);
+        }
+
+        .info-text h4 {
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+            color: var(--color-light);
+        }
+
+        .info-text p {
+            font-size: 0.9rem;
+            color: var(--color-light-dimmed);
+            line-height: 1.5;
+        }
+
+        /* Already Submitted Card */
+        .already-submitted {
+            display: none;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .already-submitted.show {
+            display: block;
+        }
+
+        .already-submitted .checkmark-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-primary), #7367f0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        .already-submitted .checkmark-circle svg {
+            width: 40px;
+            height: 40px;
+            stroke: white;
+            fill: none;
+            stroke-width: 3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(74, 108, 247, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(74, 108, 247, 0.5);
+            }
+        }
+
+        .already-submitted h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #4a6cf7, #9785ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .already-submitted p {
+            color: var(--color-light-dimmed);
+            font-size: 1.1rem;
+            max-width: 500px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Toast */
+        .toast-container {
+            position: fixed;
+            top: 80px;
+            left: 20px;
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            pointer-events: none;
+        }
+
+        .toast {
+            min-width: 320px;
+            padding: 16px;
+            border-radius: 12px;
+            background: var(--color-dark-lighter);
+            color: var(--color-light);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            pointer-events: auto;
+            animation: toast-in 0.35s ease forwards;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .toast.success {
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .toast.error {
+            border-left: 4px solid #ff4d5f;
+        }
+
+        .toast-message {
+            font-size: 14px;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        .toast-close {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: var(--color-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background 0.2s;
+        }
+
+        .toast-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .toast.fade-out {
+            animation: toast-out 0.35s ease forwards;
+        }
+
+        @keyframes toast-in {
+            0% {
+                opacity: 0;
+                transform: translateX(-100%);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes toast-out {
+            0% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateX(-100%);
+            }
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 991px) {
+            .feedback-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .feedback-hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .feedback-hero {
+                padding: 8rem 0 4rem;
+            }
+
+            .feedback-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            .feedback-hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .feedback-form {
+                padding: 1.5rem;
+            }
+
+            .form-group label {
+                font-size: 0.9rem;
+            }
+
+            .toast-container {
+                top: 70px;
+                left: 10px;
+                right: 10px;
+            }
+
+            .toast {
+                min-width: unset;
+                width: 100%;
+                padding: 12px 16px;
+            }
+
+            .toast-message {
+                font-size: 13px;
+            }
+
+            .form-control {
+                padding: 0.8rem 1rem;
+                font-size: 16px;
+            }
+
+            .btn-primary {
+                padding: 0.8rem 1.5rem;
+                font-size: 16px;
+                min-height: 44px;
+            }
+
+            input[type="text"],
+            input[type="email"],
+            textarea {
+                font-size: 16px !important;
+            }
+
+            .info-item {
+                flex-direction: column;
+            }
+
+            .info-icon {
+                margin-bottom: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="loading">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="spinner"></div>
+            <div class="loading-text">Loading Akash's World...</div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">AM</a>
+            </div>
+            <div class="menu-btn">
+                <div class="menu-btn__burger"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="pc-setup.html">PC Specs</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="subscribe.html">Subscribe</a></li>
+                <li><a href="feedback.html" class="active contact-btn">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <!-- Hero Section -->
+    <section class="page-header feedback-hero">
+        <div class="hero-background">
+            <div id="particles-js"></div>
+        </div>
+        <div class="container">
+            <h1 class="gradient-text" data-aos="fade-up">Share Your <span>Feedback</span></h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Your honest feedback helps me improve my
+                portfolio. Rate your experience and share your thoughts!</p>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+        <div class="container">
+            <!-- Already Submitted View -->
+            <div class="already-submitted" id="alreadySubmitted">
+                <div class="checkmark-circle">
+                    <svg viewBox="0 0 24 24">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <h2>Thank You!</h2>
+                <p>You've already submitted your feedback. Your response has been recorded and is greatly appreciated.
+                    Thank you for helping me improve!</p>
+            </div>
+
+            <!-- Feedback Form Grid -->
+            <div class="feedback-grid" id="feedbackGrid">
+                <div class="feedback-form-container" data-aos="fade-right">
+                    <h2 class="section-title">Rate My Portfolio</h2>
+                    <form id="feedbackForm" class="feedback-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-control"
+                                placeholder="Enter your email address" required>
+                        </div>
+
+                        <!-- Rating: Overall Experience -->
+                        <div class="rating-section">
+                            <div class="rating-container">
+                                <span class="rating-label">Overall Experience</span>
+                                <div class="stars">
+                                    <input type="radio" id="overall5" name="overall_rating" value="5" required>
+                                    <label for="overall5">★</label>
+                                    <input type="radio" id="overall4" name="overall_rating" value="4">
+                                    <label for="overall4">★</label>
+                                    <input type="radio" id="overall3" name="overall_rating" value="3">
+                                    <label for="overall3">★</label>
+                                    <input type="radio" id="overall2" name="overall_rating" value="2">
+                                    <label for="overall2">★</label>
+                                    <input type="radio" id="overall1" name="overall_rating" value="1">
+                                    <label for="overall1">★</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rating: Visual Design & UI -->
+                        <div class="rating-section">
+                            <div class="rating-container">
+                                <span class="rating-label">Visual Design & UI</span>
+                                <div class="stars">
+                                    <input type="radio" id="design5" name="design_rating" value="5" required>
+                                    <label for="design5">★</label>
+                                    <input type="radio" id="design4" name="design_rating" value="4">
+                                    <label for="design4">★</label>
+                                    <input type="radio" id="design3" name="design_rating" value="3">
+                                    <label for="design3">★</label>
+                                    <input type="radio" id="design2" name="design_rating" value="2">
+                                    <label for="design2">★</label>
+                                    <input type="radio" id="design1" name="design_rating" value="1">
+                                    <label for="design1">★</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rating: Navigation & Usability -->
+                        <div class="rating-section">
+                            <div class="rating-container">
+                                <span class="rating-label">Navigation & Usability</span>
+                                <div class="stars">
+                                    <input type="radio" id="nav5" name="navigation_rating" value="5" required>
+                                    <label for="nav5">★</label>
+                                    <input type="radio" id="nav4" name="navigation_rating" value="4">
+                                    <label for="nav4">★</label>
+                                    <input type="radio" id="nav3" name="navigation_rating" value="3">
+                                    <label for="nav3">★</label>
+                                    <input type="radio" id="nav2" name="navigation_rating" value="2">
+                                    <label for="nav2">★</label>
+                                    <input type="radio" id="nav1" name="navigation_rating" value="1">
+                                    <label for="nav1">★</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rating: Content & Organization -->
+                        <div class="rating-section">
+                            <div class="rating-container">
+                                <span class="rating-label">Content & Organization</span>
+                                <div class="stars">
+                                    <input type="radio" id="content5" name="content_rating" value="5" required>
+                                    <label for="content5">★</label>
+                                    <input type="radio" id="content4" name="content_rating" value="4">
+                                    <label for="content4">★</label>
+                                    <input type="radio" id="content3" name="content_rating" value="3">
+                                    <label for="content3">★</label>
+                                    <input type="radio" id="content2" name="content_rating" value="2">
+                                    <label for="content2">★</label>
+                                    <input type="radio" id="content1" name="content_rating" value="1">
+                                    <label for="content1">★</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rating: Performance & Speed -->
+                        <div class="rating-section">
+                            <div class="rating-container">
+                                <span class="rating-label">Performance & Speed</span>
+                                <div class="stars">
+                                    <input type="radio" id="speed5" name="speed_rating" value="5" required>
+                                    <label for="speed5">★</label>
+                                    <input type="radio" id="speed4" name="speed_rating" value="4">
+                                    <label for="speed4">★</label>
+                                    <input type="radio" id="speed3" name="speed_rating" value="3">
+                                    <label for="speed3">★</label>
+                                    <input type="radio" id="speed2" name="speed_rating" value="2">
+                                    <label for="speed2">★</label>
+                                    <input type="radio" id="speed1" name="speed_rating" value="1">
+                                    <label for="speed1">★</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comments">Additional Comments</label>
+                            <textarea id="comments" name="comments" class="form-control"
+                                placeholder="Share any additional thoughts or suggestions..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span>Submit Feedback</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Info -->
+                <div class="feedback-info" data-aos="fade-left">
+                    <div class="info-card">
+                        <h3>Why Your Feedback Matters</h3>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>Improve Quality</h4>
+                                <p>Your ratings help me identify what's working well and what needs improvement.</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>Guide Development</h4>
+                                <p>Your suggestions directly influence the future updates and features of this
+                                    portfolio.</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>Community Driven</h4>
+                                <p>Every piece of feedback makes this portfolio better for all visitors.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Rating Guide</h3>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>5 Stars — Excellent</h4>
+                                <p>Exceeded expectations, outstanding experience</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>3 Stars — Average</h4>
+                                <p>Meets basic expectations, room for improvement</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4V6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z" />
+                                </svg>
+                            </div>
+                            <div class="info-text">
+                                <h4>1 Star — Needs Work</h4>
+                                <p>Significant issues that need attention</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crawl Links -->
+    <div style="display: none;">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="pc-setup.html">PC Specs</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="404.html">404 Page</a>
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="robots.txt">Robots</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave"
+                        d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(74, 108, 247, 0.1)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(74, 108, 247, 0.07)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(74, 108, 247, 0.05)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="rgba(74, 108, 247, 0.03)" />
+                </g>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-branding">
+                    <h3 class="footer-logo">Akash Mishra</h3>
+                    <p class="footer-tagline">Commerce Student. Hobby Developer. Gamer.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/919336323925" class="footer-social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:akashmishra.site@gmail.com" class="footer-social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="Email">
+                            <svg viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/akash__mishra.07/" class="footer-social-link" target="_blank"
+                            rel="noopener noreferrer" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-container">
+                    <div class="footer-links-section">
+                        <h4 class="footer-heading">Navigation</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="skills.html">Skills</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-section">
+                        <h4 class="footer-heading">More</h4>
+                        <ul class="footer-links">
+                            <li><a href="pc-setup.html">PC Specs</a></li>
+                            <li><a href="resume.html">Resume</a></li>
+                            <li><a href="feedback.html">Feedback</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-section">
+                        <h4 class="footer-heading">Contact</h4>
+                        <ul class="footer-links">
+                            <li><a href="contact.html">Get In Touch</a></li>
+                            <li><a href="https://wa.me/919336323925" target="_blank"
+                                    rel="noopener noreferrer">WhatsApp</a></li>
+                            <li><a href="mailto:akashmishra.site@gmail.com" target="_blank"
+                                    rel="noopener noreferrer">Email</a></li>
+                            <li><a href="https://www.instagram.com/akash__mishra.07/" target="_blank"
+                                    rel="noopener noreferrer">Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2025 Akash Mishra. All Rights Reserved.</p>
+            <div class="footer-credits">
+                <p>Designed & Built with <span class="heart">❤️</span> by <span class="highlight">Akash</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Matrix Text Effect (Easter Egg) -->
+    <canvas id="matrix-canvas" class="matrix-effect"></canvas>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+
+    <!-- Firebase & Form Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js";
+        import { getDatabase, ref, set } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyDUKoYOKd88okB9gECF9vBUZzSnlSrKHNc",
+            authDomain: "feedback-rate-page.firebaseapp.com",
+            projectId: "feedback-rate-page",
+            storageBucket: "feedback-rate-page.firebasestorage.app",
+            messagingSenderId: "893734399786",
+            appId: "1:893734399786:web:a765a503c1bcea03fa3853",
+            databaseURL: "https://feedback-rate-page-default-rtdb.firebaseio.com"
+        };
+
+        function showToast(message, type = 'error') {
+            const container = document.querySelector('.toast-container') || (() => {
+                const c = document.createElement('div');
+                c.className = 'toast-container';
+                document.body.appendChild(c);
+                return c;
+            })();
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `
+                <div class="toast-content"><p class="toast-message">${message}</p></div>
+                <button class="toast-close" aria-label="Close">×</button>
+            `;
+            container.appendChild(toast);
+            toast.querySelector('.toast-close').addEventListener('click', () => {
+                toast.classList.add('fade-out');
+                setTimeout(() => toast.remove(), 350);
+            });
+            setTimeout(() => {
+                if (toast.parentElement) {
+                    toast.classList.add('fade-out');
+                    setTimeout(() => { if (toast.parentElement) toast.remove(); }, 350);
+                }
+            }, 5000);
+        }
+
+        // Check duplicate submission
+        const feedbackGrid = document.getElementById('feedbackGrid');
+        const alreadySubmitted = document.getElementById('alreadySubmitted');
+
+        if (localStorage.getItem('feedbackSubmitted')) {
+            feedbackGrid.style.display = 'none';
+            alreadySubmitted.classList.add('show');
+        }
+
+        // Initialize Firebase
+        try {
+            const app = initializeApp(firebaseConfig);
+            const database = getDatabase(app);
+
+            const feedbackForm = document.getElementById('feedbackForm');
+            feedbackForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                const submitBtn = document.getElementById('submitBtn');
+                const originalHTML = submitBtn.innerHTML;
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<div class="spinner-small"></div><span>Submitting...</span>';
+
+                try {
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const comments = document.getElementById('comments').value.trim();
+
+                    if (!name || !email) {
+                        showToast('Name and email are required');
+                        return;
+                    }
+
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email)) {
+                        showToast('Please enter a valid email address');
+                        return;
+                    }
+
+                    const ratingFields = ['overall', 'design', 'navigation', 'content', 'speed'];
+                    const ratings = {};
+                    const missing = [];
+
+                    ratingFields.forEach(field => {
+                        const val = document.querySelector(`input[name="${field}_rating"]:checked`)?.value;
+                        if (!val) missing.push(field.replace('_', ' '));
+                        ratings[field] = val ? parseInt(val) : null;
+                    });
+
+                    if (missing.length > 0) {
+                        showToast(`Please provide ratings for: ${missing.join(', ')}`, 'error');
+                        return;
+                    }
+
+                    const feedbackData = {
+                        mainInfo: {
+                            name: name,
+                            email: email,
+                            comments: comments,
+                            submissionDate: new Date().toISOString()
+                        },
+                        ratings: ratings
+                    };
+
+                    const nameKey = name.toLowerCase().replace(/[^a-z0-9]/g, '_');
+                    const timeKey = new Date().getTime();
+                    const feedbackRef = ref(database, `feedback/${nameKey}_${timeKey}`);
+                    await set(feedbackRef, feedbackData);
+
+                    // Set duplicate prevention flag
+                    localStorage.setItem('feedbackSubmitted', 'true');
+
+                    showToast('Thank you for your feedback!', 'success');
+                    feedbackForm.reset();
+
+                    // Show already submitted view
+                    setTimeout(() => {
+                        feedbackGrid.style.display = 'none';
+                        alreadySubmitted.classList.add('show');
+                    }, 1500);
+
+                } catch (error) {
+                    console.error('Error:', error);
+                    showToast('There was an error submitting your feedback. Please try again.', 'error');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalHTML;
+                }
+            });
+        } catch (error) {
+            console.error("Firebase initialization error:", error);
+            showToast('Error initializing the feedback system. Please try again later.', 'error');
+        }
+    </script>
+
+    <!-- Custom Scripts -->
+    <script src="js/cursor.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/matrix.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/main.js"></script>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/688738aff072f7192b20daba/1j183asde';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+
+</html>
